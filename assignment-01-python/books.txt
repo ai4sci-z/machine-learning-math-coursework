@@ -1,0 +1,10 @@
+Python Basics,John Smith,5
+Machine Learning Intro,Jane Doe,3
+Data Science Practice,Alan Turing,0
+Deep Learning in Practice,Mary Johnson,2
+Algorithms Unlocked,Donald Knuth,4
+Statistics Essentials,David Cox,1
+Artificial Intelligence,Stuart Russell,3
+Computer Vision,Fei-Fei Li,2
+Natural Language Processing,Christopher Manning,4
+Reinforcement Learning,Richard Sutton,0

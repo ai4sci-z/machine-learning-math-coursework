@@ -1,0 +1,49 @@
+{
+  "seed": 20261108,
+  "n": 60000,
+  "d": 784,
+  "scale": "pixel / 255",
+  "k90": 87,
+  "ratio_before": 0.8988046501415861,
+  "ratio_at": 0.9001062226424886,
+  "total_variance": 52.72503549512755,
+  "sample_index_zero_based": 1866,
+  "sample_label": 6,
+  "errors": {
+    "0": 35.502934896000696,
+    "5": 27.87545687743518,
+    "30": 12.659635562859524,
+    "50": 9.478529540062208,
+    "100": 3.9012170302743328,
+    "400": 0.09787391636103522,
+    "784": 3.7084901412337696e-28
+  },
+  "subset_digits": [
+    0,
+    1
+  ],
+  "subset_counts": [
+    5923,
+    6742
+  ],
+  "retained_variance_random_pca": [
+    0.002072375125678303,
+    0.41140560065572046
+  ],
+  "separation_ratio_random_pca": [
+    0.5349079430727056,
+    9.160459549949762
+  ],
+  "checks_full": {
+    "raw_min_eigenvalue": -3.7584586204971444e-16,
+    "orthogonality_error": 5.551115123125783e-15,
+    "eigen_equation_relative_error": 2.3941055698886655e-15
+  },
+  "checks_subset": {
+    "raw_min_eigenvalue": -4.418440095622539e-16,
+    "orthogonality_error": 4.218847493575595e-15,
+    "eigen_equation_relative_error": 2.5312562283660067e-15
+  },
+  "data_url": "https://storage.googleapis.com/tensorflow/tf-keras-datasets/mnist.npz",
+  "data_sha256": "731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1"
+}

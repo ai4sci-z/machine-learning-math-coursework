@@ -1,0 +1,116 @@
+{
+  "name": "adamw_wsd",
+  "config": {
+    "name": "adamw_wsd",
+    "optimizer": "adamw",
+    "schedule": "wsd",
+    "learning_rate": 0.001,
+    "rope": true
+  },
+  "seed": 2601210142,
+  "device": "mps",
+  "precision": "float32",
+  "updates": 2643,
+  "torch_version": "2.15.0",
+  "parameter_counts": {
+    "token_embedding": 2097152,
+    "attention_per_layer": 262144,
+    "attention_all_layers": 524288,
+    "ffn_per_layer": 524288,
+    "ffn_all_layers": 1048576,
+    "pre_norms_per_layer": 512,
+    "pre_norms_all_layers": 1024,
+    "final_norm": 256,
+    "tied_output_projection_additional": 0,
+    "total_trainable": 3671296
+  },
+  "train_sequences": 10572,
+  "train_tokens": 2706432,
+  "validation_sequences": 1115,
+  "validation_tokens": 285440,
+  "weight_decay": 0.1,
+  "gradient_clipping": "none",
+  "weight_initialization": "Normal(0, 0.02) for embeddings and linear weights; RMSNorm scale=1",
+  "history": [
+    {
+      "update": 264,
+      "train_tokens": 270336,
+      "train_ce": 7.0163655281066895,
+      "validation_ce": 6.303646087646484,
+      "learning_rate": 0.001
+    },
+    {
+      "update": 528,
+      "train_tokens": 540672,
+      "train_ce": 6.125080585479736,
+      "validation_ce": 5.999857425689697,
+      "learning_rate": 0.001
+    },
+    {
+      "update": 792,
+      "train_tokens": 811008,
+      "train_ce": 5.882221221923828,
+      "validation_ce": 5.8035664558410645,
+      "learning_rate": 0.001
+    },
+    {
+      "update": 1056,
+      "train_tokens": 1081344,
+      "train_ce": 5.7244486808776855,
+      "validation_ce": 5.6546196937561035,
+      "learning_rate": 0.001
+    },
+    {
+      "update": 1320,
+      "train_tokens": 1351680,
+      "train_ce": 5.565040588378906,
+      "validation_ce": 5.540594577789307,
+      "learning_rate": 0.001
+    },
+    {
+      "update": 1584,
+      "train_tokens": 1622016,
+      "train_ce": 5.4783759117126465,
+      "validation_ce": 5.461359977722168,
+      "learning_rate": 0.001
+    },
+    {
+      "update": 1848,
+      "train_tokens": 1892352,
+      "train_ce": 5.38530969619751,
+      "validation_ce": 5.3755879402160645,
+      "learning_rate": 0.001
+    },
+    {
+      "update": 2112,
+      "train_tokens": 2162688,
+      "train_ce": 5.303685665130615,
+      "validation_ce": 5.33292818069458,
+      "learning_rate": 0.001
+    },
+    {
+      "update": 2376,
+      "train_tokens": 2433024,
+      "train_ce": 5.212893962860107,
+      "validation_ce": 5.207556247711182,
+      "learning_rate": 0.000508924505189423
+    },
+    {
+      "update": 2640,
+      "train_tokens": 2703360,
+      "train_ce": 5.084749221801758,
+      "validation_ce": 5.11735725402832,
+      "learning_rate": 7.96531374983589e-08
+    },
+    {
+      "update": 2643,
+      "train_tokens": 2706432,
+      "train_ce": 5.121237277984619,
+      "validation_ce": 5.11735725402832,
+      "learning_rate": 0.0
+    }
+  ],
+  "final_train_ce": 5.121237277984619,
+  "final_validation_ce": 5.11735725402832,
+  "elapsed_seconds": 81.98844699998153
+}
